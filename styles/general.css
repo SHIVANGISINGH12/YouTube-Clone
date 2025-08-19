@@ -3,12 +3,13 @@ a{
   color: black;
 }
 p {
-  font-family: Roboto, Arial;
+  box-sizing: border-box;
   margin-top: 0;
   margin-bottom: 0;
 }
 
 body {
+  font-family: Roboto, Arial;
   padding-left: 160px;
   padding-right: 50px;
   padding-top: 120px;
