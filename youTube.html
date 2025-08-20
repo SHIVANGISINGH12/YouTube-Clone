@@ -33,9 +33,23 @@
         </button>
       </div>
       <div class="right-section">
-        <div class="upload-icon-container">
+        <div class="upload-icon-container js-upload-icon-container">
           <img class="upload-icon" src="icons/upload.svg" />
           <div class="tooltip">Create</div>
+          <div class="upload-icon-dropdown hidden">
+            <div class="upload-video">
+              <ion-icon name="videocam-outline"></ion-icon>
+              <p>Upload video</p>
+            </div>
+            <div class="go-live">
+              <ion-icon name="radio-outline"></ion-icon>
+              <p>Go live</p>
+            </div>
+            <div class="create-post">
+              <ion-icon name="create-outline"></ion-icon>
+              <p>Create post</p>
+            </div>
+          </div>
         </div>
 
         <div class="youtube-apps-icon-container">
@@ -380,7 +394,9 @@
         <div class="video-info-grid">
           <div class="channel-picture-container">
             <div class="channel-picture">
-              <a href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg" target="_blank"
+              <a
+                href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg"
+                target="_blank"
                 ><img
                   class="profile-picture"
                   src="channel-pictures/channel-8.jpeg"
@@ -420,7 +436,9 @@
         <div class="video-info-grid">
           <div class="channel-picture-container">
             <div class="channel-picture">
-              <a href="https://www.youtube.com/@OFFICIALTHENXSTUDIOS" target="_blank"
+              <a
+                href="https://www.youtube.com/@OFFICIALTHENXSTUDIOS"
+                target="_blank"
                 ><img
                   class="profile-picture"
                   src="channel-pictures/channel-9.jpeg"
@@ -571,5 +589,14 @@
         </div>
       </div>
     </div>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="scripts/header.js"></script>
   </body>
 </html>
